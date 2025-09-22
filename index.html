@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <title>Mad Lib</title>
+        <meta name='viewport' content='width=device-width, initial-scale=1'>
+        <link rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+    </head>
+
+    <body>
+        <h1>Mad Lib</h1>
+        <hr>
+        <h2>Mad Lib Instructions</h2>
+        <p>Fill in all of the input boxes, then click the <em>"Mad Lib"</em> button.</p>
+        <div class="inputs">
+            <ol type="I">
+                <li>Plural <span>Noun</span>: <input id = "plural-noun" type="text"></li>
+                <li><span>Adjective</span>: <input id = "adjective" type="text"></li>
+                <li>Present Tense <span>Verb</span>: <input id = "verb" type="text"></li>
+                <li><span>Noun</span>: <input id = "noun" type="text"></li>
+            </ol>
+        </div>
+        <p><button class="first-button" id="mad-lib-btn">Mad Lib Result</button><button id="mad-lib-ex" class="second-button">Mad Lib Example</button></p>
+        <hr>
+        <h2>Mad Lib Results</h2>
+        <p id="result"></p>
+
+        <script src='script.js'></script>
+    </body>
+</html>
